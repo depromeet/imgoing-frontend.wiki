@@ -1,3 +1,3 @@
 # [HOME](https://github.com/depromeet/imgoing-frontend/wiki)
 
-# ⚙️ [Conventions](https://github.com/depromeet/imgoing-frontend/wiki/Conventions)
+### ⚙️ [Conventions](https://github.com/depromeet/imgoing-frontend/wiki/Conventions)
