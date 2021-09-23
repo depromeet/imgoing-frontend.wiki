@@ -2,7 +2,9 @@
 
 ### ⚙️ [Conventions](https://github.com/depromeet/imgoing-frontend/wiki/Conventions)
 
-### 🗓 [Scrum & Sprint](https://github.com/depromeet/imgoing-frontend/wiki/Scrum-Sprint)
+### 🗓 Schudule
+*  [Scrum](https://github.com/depromeet/imgoing-frontend/wiki/Scrum)
+*  [Sprint](https://github.com/depromeet/imgoing-frontend/wiki/Sprint)
 
 ### 📄 Documents
 
