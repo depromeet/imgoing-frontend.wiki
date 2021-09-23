@@ -2,7 +2,7 @@
 
 ### ⚙️ [Conventions](https://github.com/depromeet/imgoing-frontend/wiki/Conventions)
 
-### 🗓 [Scrum & Sprint](https://github.com/depromeet/imgoing-frontend/wiki/Scrum)
+### 🗓 [Scrum & Sprint](https://github.com/depromeet/imgoing-frontend/wiki/Scrum-&-Sprint)
 
 ### 📄 Documents
 
