@@ -49,6 +49,9 @@ main - develop - feature/{name}
 
 
 ## PR
+```
+[${type}/${branch-name}] ${title}
+```
 * 2명 이상 approve 해야 merge 가능
 * 코드 리뷰 꼼꼼히
 * template
