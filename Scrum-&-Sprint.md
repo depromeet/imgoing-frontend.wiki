@@ -17,7 +17,7 @@
 | 6    | [10](https://github.com/depromeet/imgoing-frontend/wiki/scrum1010)   | [11](https://github.com/depromeet/imgoing-frontend/wiki/scrum1011)   | 12   | 13   | [14](https://github.com/depromeet/imgoing-frontend/wiki/scrum1014)   | [15](https://github.com/depromeet/imgoing-frontend/wiki/scrum1015)   | 16   |
 | 8    | 17   | 18   | 19   | [20](https://github.com/depromeet/imgoing-frontend/wiki/scrum1020)   | [21](https://github.com/depromeet/imgoing-frontend/wiki/scrum1021)   | 22   | 23   |
 | [7](https://github.com/depromeet/imgoing-frontend/wiki/sprint7)    | 24   | [25](https://github.com/depromeet/imgoing-frontend/wiki/scrum1025)   | 26   | [27](https://github.com/depromeet/imgoing-frontend/wiki/scrum1027)   | 28   | [29](https://github.com/depromeet/imgoing-frontend/wiki/scrum1029)   | 30   |
-| [9](https://github.com/depromeet/imgoing-frontend/wiki/sprint9)    | 31   | 
+| [회고](https://github.com/depromeet/imgoing-frontend/wiki/sprint9)    | 31   | 
 
 ### 11월
 | 주차 | 일   | 월   | 화   | 수   | 목   | 금   | 토   |
